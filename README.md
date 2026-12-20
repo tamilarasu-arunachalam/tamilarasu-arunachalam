@@ -5,10 +5,10 @@
 
 [![Tamilarasu Arunachalam LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tamilarasu-arunachalam/?target=_blank)
 [![Tamilarasu Arunachalam Github](https://img.shields.io/badge/GitHub-%2312100E.svg?&style=for-the-badge&logo=Github&logoColor=white)](https://www.github.com/tamilarasu-arunachalam/)
-[![Tamilarasu Arunachalam Instagram](https://img.shields.io/badge/Instagram-%23E1306C.svg?&style=for-the-badge&logo=Instagram&logoColor=white)](https://www.instagram.com/tamil_arasu_a/)
-[![Tamilarasu Arunachalam Twitter](https://img.shields.io/badge/twitter-%231DA1F2.svg?&style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/tamilarasua21)
+[![Tamilarasu Arunachalam Instagram](https://img.shields.io/badge/Instagram-%23E1306C.svg?&style=for-the-badge&logo=Instagram&logoColor=white)](https://www.instagram.com/tamilarasu_arunachalam/)
+[![Tamilarasu Arunachalam Twitter](https://img.shields.io/badge/twitter-%231DA1F2.svg?&style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/tamilarasua2101)
 [![Tamilarasu Arunachalam Gmail](https://img.shields.io/badge/Gmail-%23C9C9C9.svg?&style=for-the-badge&logo=Gmail&logoColor=red)](mailto:tamilarasu.arunachalam@gmail.com)
-[![Tamilarasu Arunachalam Website](https://img.shields.io/badge/Website-%23FCBA03.svg?&style=for-the-badge&logo=GoogleChrome&logoColor=black)](https://tamilarasu.me)
+[![Tamilarasu Arunachalam Website](https://img.shields.io/badge/Website-%23FCBA03.svg?&style=for-the-badge&logo=GoogleChrome&logoColor=black)](https://tamilarasu.blog)
 ![visitors](https://visitor-badge.glitch.me/badge?page_id=tamilarasu-arunachalam.tamilarasu-arunachalam)<br/>
 <img src="https://miro.medium.com/max/1360/0*gqO3slLmGb4mUeje.gif"><br/>
 <img alt="Microsoft Dynamics-365" height="30" src="https://img.icons8.com/color/2x/dynamics-365.png">
